@@ -1,0 +1,17 @@
+{
+   "actionTitle": {
+      "message": "打开 QA-Ai-Assistant"
+   },
+   "commandOpenPanel": {
+      "message": "打开 QA-Ai-Assistant 侧边栏"
+   },
+   "extDescription": {
+      "message": "在你的浏览器中工作的 AI 智能体，位于页面旁的侧边栏中"
+   },
+   "extName": {
+      "message": "QA-Ai-Assistant"
+   },
+   "menuAskAboutSelection": {
+      "message": "向 QA-Ai-Assistant 询问这段内容"
+   }
+}

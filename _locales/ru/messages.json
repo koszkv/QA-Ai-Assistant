@@ -1,0 +1,17 @@
+{
+   "actionTitle": {
+      "message": "Открыть QA-Ai-Assistant"
+   },
+   "commandOpenPanel": {
+      "message": "Открыть панель QA-Ai-Assistant"
+   },
+   "extDescription": {
+      "message": "ИИ-агент, который работает в вашем браузере, в боковой панели рядом со страницей"
+   },
+   "extName": {
+      "message": "QA-Ai-Assistant"
+   },
+   "menuAskAboutSelection": {
+      "message": "Спросить QA-Ai-Assistant об этом"
+   }
+}

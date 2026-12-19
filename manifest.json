@@ -1,0 +1,36 @@
+{
+   "action": {
+      "default_icon": "icon-32.png",
+      "default_title": "__MSG_actionTitle__"
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "module"
+   },
+   "commands": {
+      "open-panel": {
+         "description": "__MSG_commandOpenPanel__",
+         "suggested_key": {
+            "default": "Alt+Shift+N"
+         }
+      }
+   },
+   "default_locale": "en",
+   "description": "__MSG_extDescription__",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "16": "icon-16.png",
+      "48": "icon-48.png",
+      "128": "icon-128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlFtGIuv2hNTcJBgROqRdyqbrP7IsII4XCvV3R7NU3ZcA3Jc8hB6/fjUv1EIVZDQVeAsBu/3BIL2+127wSIv7jW4PNDxMEzBE4SkkwQyOvCtOOw3jT5qquwQEhd808BzL2FNprU0m3I6uSe92nO/AQYc5/NTWEGPsZ4OeoSg/S31Ho8yup7VGiroUZ8prbRTSUCAOFmwaHWBTGG7YRoFno5S67Pr4gMrR91NmXU3ZqUX/P8gBesbpXCEzRbenPYTfhqwnPXhtIvzaRoB25pWiLSqnsDXk/rERW+cHqgcl7ixCf334FL8MMQ8Ayv5Iwfpd8NNGr/xwijqEjtPfO6xNNwIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extName__",
+   "optional_permissions": [ "tabGroups", "notifications", "downloads", "downloads.open" ],
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options.html"
+   },
+   "permissions": [ "debugger", "tabs", "sidePanel", "storage", "webNavigation", "unlimitedStorage", "alarms", "offscreen", "contextMenus", "scripting" ],
+   "version": "0.3.0"
+}
