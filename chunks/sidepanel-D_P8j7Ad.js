@@ -177,25 +177,39 @@ import{a as e,c as t,i as n,l as r,n as i,o as a,s as o,t as s}from"./jsx-runtim
         if(cell&&cell.tagName==='TD'){
           var table=cell.closest('table');
           if(table){
-            var col=cell.cellIndex;
-            var hc=null;
-            if(table.tHead&&table.tHead.rows.length){
-              var trh=table.tHead.rows[table.tHead.rows.length-1];
-              if(trh.cells[col])hc=trh.cells[col];
-            }
-            if(!hc&&table.rows.length){
-              var fr=table.rows[0];
-              var thc=0;
-              for(var ci=0;ci<fr.cells.length;ci++){
-                var rc=String(attr(fr.cells[ci],'role')||'').toLowerCase();
-                if(fr.cells[ci].tagName==='TH'||rc==='columnheader')thc++;
+            var h2cpos=0;
+            var h2prow=cell.parentElement;
+            if(h2prow&&h2prow.cells){
+              for(var h2pi=0;h2pi<h2prow.cells.length;h2pi++){
+                if(h2prow.cells[h2pi]===cell)break;
+                h2cpos+=parseInt(attr(h2prow.cells[h2pi],'colspan'),10)||1;
               }
-              if(thc>0&&fr.cells[col])hc=fr.cells[col];
+            }else h2cpos=cell.cellIndex;
+            var h2rows=[];
+            if(table.tHead){
+              for(var h2ti=0;h2ti<table.tHead.rows.length;h2ti++)h2rows.push(table.tHead.rows[h2ti]);
+            }else if(table.rows.length)h2rows.push(table.rows[0]);
+            var h2pick='';
+            for(var h2ri=0;h2ri<h2rows.length;h2ri++){
+              var h2row=h2rows[h2ri];
+              if(!h2row||!h2row.cells)continue;
+              var h2pos=0;
+              for(var h2ci=0;h2ci<h2row.cells.length;h2ci++){
+                var h2cell=h2row.cells[h2ci];
+                var h2cs=parseInt(attr(h2cell,'colspan'),10)||1;
+                if(h2cpos>=h2pos&&h2cpos<h2pos+h2cs){
+                  var h2role=String(attr(h2cell,'role')||'').toLowerCase();
+                  var h2head=h2cell.tagName==='TH'||h2role==='columnheader'||(table.tHead&&table.tHead.contains(h2cell));
+                  if(h2head){
+                    var h2text=cellText(h2cell);
+                    if(h2text)h2pick=h2text;
+                  }
+                  break;
+                }
+                h2pos+=h2cs;
+              }
             }
-            if(hc&&((table.tHead&&table.tHead.contains(hc))||hc.tagName==='TH'||String(attr(hc,'role')||'').toLowerCase()==='columnheader')){
-              var tt=cellText(hc);
-              if(tt)return tt;
-            }
+            if(h2pick)return h2pick;
           }
         }
         var root=grid||document;
