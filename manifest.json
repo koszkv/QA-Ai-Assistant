@@ -32,5 +32,5 @@
       "page": "options.html"
    },
    "permissions": [ "debugger", "tabs", "sidePanel", "storage", "webNavigation", "unlimitedStorage", "alarms", "offscreen", "contextMenus", "scripting" ],
-   "version": "0.3.0"
+   "version": "0.4.0"
 }

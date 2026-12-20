@@ -2,7 +2,7 @@
 
 An open-source AI assistant and browser automation agent that lives in your browser's side panel, next to the page you are working with.
 
-**Version:** 0.3.0 · **Manifest:** V3 · **License:** Apache-2.0
+**Version:** 0.4.0 · **Manifest:** V3 · **License:** Apache-2.0
 
 - [English](#english)
 - [Русский](#русский)
@@ -39,7 +39,7 @@ QA-Ai-Assistant is a browser extension (Manifest V3) for QA engineers, testers a
 
 ### Install (developer / unpacked build)
 
-1. Download the release archive `QA-Ai-Assistant-0.3.0-opera.zip` from the [Releases](../../releases) page and unpack it, or use the files in this repository directly.
+1. Download the release archive `QA-Ai-Assistant-0.4.0-opera.zip` from the [Releases](../../releases) page and unpack it, or use the files in this repository directly.
 2. Open your Chromium-based browser:
    - **Opera:** `opera://extensions` → enable *Developer mode* → *Load unpacked* → select the unpacked folder.
    - **Chrome:** `chrome://extensions` → enable *Developer mode* → *Load unpacked*.
@@ -92,7 +92,7 @@ QA-Ai-Assistant — расширение для браузера (Manifest V3) �
 
 ### Установка (сборка для разработчиков)
 
-1. Скачайте архив релиза `QA-Ai-Assistant-0.3.0-opera.zip` со страницы [Releases](../../releases) и распакуйте его — либо используйте файлы этого репозитория напрямую.
+1. Скачайте архив релиза `QA-Ai-Assistant-0.4.0-opera.zip` со страницы [Releases](../../releases) и распакуйте его — либо используйте файлы этого репозитория напрямую.
 2. Откройте браузер на Chromium:
    - **Opera:** `opera://extensions` → включите *Режим разработчика* → *Загрузить распакованное расширение* → выберите папку.
    - **Chrome:** `chrome://extensions` → включите *Режим разработчика* → *Загрузить распакованное расширение*.
