@@ -18,6 +18,10 @@ An open-source AI assistant and browser automation agent that lives in your brow
 
 ![Settings, English](docs/screenshots/settings-en.png)
 
+| Settings + side panel — English | Settings + side panel — Русский |
+| --- | --- |
+| ![Settings and side panel, English](docs/screenshots/settings-panel-en.png) | ![Настройки и боковая панель, русский](docs/screenshots/settings-panel-ru.png) |
+
 ---
 
 ## English
