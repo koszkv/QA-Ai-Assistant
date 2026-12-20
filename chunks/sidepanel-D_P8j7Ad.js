@@ -273,16 +273,27 @@ import{a as e,c as t,i as n,l as r,n as i,o as a,s as o,t as s}from"./jsx-runtim
         }
         if(el.closest&&el.closest('label')&&!el.closest('button,a,[role="button"],[role="link"]'))return;
         var col=columnOf(el);
+        var hitEl=el;
         var it=el.closest&&el.closest('a,button,summary,[role="button"],[role="link"],[role="menuitem"],[role="menuitemcheckbox"],[role="menuitemradio"],[role="tab"],[role="option"],[role="checkbox"],[role="radio"],[role="switch"],[role="treeitem"],[role="combobox"],[onclick]');
+        var cellHit=null;
+        if(it&&hitEl&&hitEl.closest){
+          var cc=hitEl.closest('td,th,[role="gridcell"],[role="cell"]');
+          if(cc&&!cc.contains(it))cellHit=cc;
+        }
         if(it)el=it;
         var name=labelFor(el);
+        var isCellVal=false;
+        if(cellHit){
+          var cv=clip(textOf(cellHit),200);
+          if(cv){name=cv;isCellVal=true}
+        }
         if(!name){
           if(it||tag==='BUTTON'||tag==='A'){var cls=attr(el,'class').split(/\s+/).filter(Boolean).slice(0,2).join(' ');if(cls)name=clip(cls,80)}
           if(!name)return;
         }
         var href='';
         if(el.tagName==='A'&&el.href&&/^https?:/i.test(el.href)&&el.href!==location.href)href=clip(el.href,160);
-        send({kind:'click',role:roleOf(el),text:name,dialog:dialogOf(el),dialogModal:__nbDialogModal,href:href,column:col});
+        send({kind:'click',role:roleOf(el),text:name,dialog:dialogOf(el),dialogModal:__nbDialogModal,href:href,column:col,cellVal:isCellVal});
       }catch(e){}
     };
     var onChange=function(ev){
@@ -409,7 +420,8 @@ function nbRecFmt(ev){
   if(ev.kind==='click'){
     var nm=ev.text||'—';
     var role=ev.role||'element';
-    if(role==='button')line='Нажать кнопку «'+nm+'»';
+    if(ev.cellVal)line='Кликнуть по значению «'+nm+'»';
+    else if(role==='button')line='Нажать кнопку «'+nm+'»';
     else if(role==='link')line='Кликнуть по ссылке «'+nm+'»';
     else if(role==='menuitem')line='Выбрать пункт меню «'+nm+'»';
     else if(role==='tab')line='Перейти на вкладку «'+nm+'»';
