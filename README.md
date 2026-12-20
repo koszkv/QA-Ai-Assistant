@@ -51,7 +51,9 @@ The extension is written in TypeScript and bundled with the WXT / Vite toolchain
 
 ### Privacy
 
-QA-Ai-Assistant has no backend server, no analytics and no telemetry. Settings, API keys, conversations and recorded steps stay in your browser profile. Requests go directly from your browser to the AI provider you choose. Full text: [PRIVACY-POLICY.md](PRIVACY-POLICY.md).
+QA-Ai-Assistant has no backend server, no analytics and no telemetry. Settings, API keys, conversations and recorded steps stay in your browser profile. Requests go directly from your browser to the AI provider you choose.
+
+Full text: [PRIVACY-POLICY.md](PRIVACY-POLICY.md) · published page: <https://koszkv.github.io/QA-Ai-Assistant/PRIVACY-POLICY.html>
 
 ### Permissions
 
@@ -102,7 +104,9 @@ QA-Ai-Assistant — расширение для браузера (Manifest V3) �
 
 ### Конфиденциальность
 
-У QA-Ai-Assistant нет собственного сервера, аналитики и телеметрии. Настройки, API-ключи, переписка и записанные шаги остаются в профиле вашего браузера. Запросы идут напрямую от вашего браузера к выбранному вами AI-провайдеру. Полный текст: [PRIVACY-POLICY.md](PRIVACY-POLICY.md).
+У QA-Ai-Assistant нет собственного сервера, аналитики и телеметрии. Настройки, API-ключи, переписка и записанные шаги остаются в профиле вашего браузера. Запросы идут напрямую от вашего браузера к выбранному вами AI-провайдеру.
+
+Полный текст: [PRIVACY-POLICY.md](PRIVACY-POLICY.md) · опубликованная версия: <https://koszkv.github.io/QA-Ai-Assistant/PRIVACY-POLICY.html>
 
 ### Разрешения
 
